@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SplashMe — Oluwatomilola Folorunsho</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            surface: '#FAFAF9',
+            card: '#FFFFFF',
+            primary: '#111827',
+            secondary: '#6B7280',
+            border: '#E5E7EB',
+            accent: '#10B981',
+          },
+          fontFamily: { sans: ['Inter', 'system-ui', 'sans-serif'] },
+        },
+      },
+    }
+  </script>
+  <style>
+    html { scroll-behavior: smooth; }
+    body { font-family: 'Inter', system-ui, sans-serif; background: #FAFAF9; color: #111827; }
+    .nav-link:hover { color: #10B981; }
+  </style>
+</head>
+<body class="bg-surface text-primary antialiased">
+  <header class="sticky top-0 z-50 bg-surface/90 backdrop-blur-md border-b border-border">
+    <nav class="max-w-6xl mx-auto px-6 h-16 flex items-center justify-between">
+      <a href="../index.html" class="font-semibold text-lg tracking-tight">Oluwatomilola Folorunsho</a>
+      <div class="hidden md:flex items-center gap-8 text-sm font-medium text-secondary">
+        <a href="../index.html#work" class="nav-link">Selected Work</a>
+        <a href="../index.html#about" class="nav-link">About</a>
+        <a href="../index.html#contact" class="nav-link">Contact</a>
+      </div>
+      <a href="../index.html" class="text-sm text-secondary hover:text-accent">← Back</a>
+    </nav>
+  </header>
+
+  <main class="max-w-4xl mx-auto px-6 py-16">
+    <div class="mb-16">
+      <p class="text-sm font-medium text-accent uppercase tracking-wide mb-3">Consumer FinTech · Mobile Application</p>
+      <h1 class="text-4xl md:text-5xl font-semibold tracking-tight mb-6">SplashMe</h1>
+      <p class="text-xl text-secondary leading-relaxed">
+        A mobile fintech application designed to simplify shared expenses by allowing users to split bills, request payments, and monitor payment progress within a clean, intuitive experience.
+      </p>
+    </div>
+
+    <section class="mb-16">
+      <h2 class="text-xl font-semibold mb-4">Overview</h2>
+      <p class="text-secondary leading-relaxed">
+        SplashMe turns the awkward and time-consuming process of splitting costs into a transparent, low-friction experience. Users can create splits, invite participants, track who has paid, and settle up without the usual back-and-forth messages or manual calculations.
+      </p>
+    </section>
+
+    <section class="mb-16">
+      <h2 class="text-xl font-semibold mb-4">Problem</h2>
+      <p class="text-secondary leading-relaxed">
+        Group payments often involve manual calculations, delayed reimbursements, and repeated reminders, creating unnecessary friction among friends, families, and colleagues.
+      </p>
+    </section>
+
+    <section class="mb-16">
+      <h2 class="text-xl font-semibold mb-4">Goal</h2>
+      <p class="text-secondary leading-relaxed">
+        Design a frictionless mobile experience that makes creating shared bills, requesting payments, and tracking settlements simple and transparent.
+      </p>
+    </section>
+
+    <section class="mb-16">
+      <h2 class="text-xl font-semibold mb-4">Target Users</h2>
+      <ul class="grid sm:grid-cols-2 gap-3 text-secondary">
+        <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-accent"></span> Students</li>
+        <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-accent"></span> Friends & Families</li>
+        <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-accent"></span> Young Professionals</li>
+        <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-accent"></span> Small Teams</li>
+      </ul>
+    </section>
+
+    <section class="mb-16">
+      <h2 class="text-xl font-semibold mb-4">Design Process</h2>
+      <div class="flex flex-wrap gap-3 text-sm">
+        <span class="px-3 py-1.5 bg-white border border-border rounded-full">User Journey Mapping</span>
+        <span class="px-3 py-1.5 bg-white border border-border rounded-full">Competitor Review</span>
+        <span class="px-3 py-1.5 bg-white border border-border rounded-full">Information Architecture</span>
+        <span class="px-3 py-1.5 bg-white border border-border rounded-full">Wireframes</span>
+        <span class="px-3 py-1.5 bg-white border border-border rounded-full">UI Design</span>
+        <span class="px-3 py-1.5 bg-white border border-border rounded-full">Testing</span>
+      </div>
+    </section>
+
+    <section class="mb-16 space-y-20">
+      <div>
+        <h3 class="text-lg font-semibold mb-2">Home</h3>
+        <p class="text-secondary text-sm mb-6">Wallet balance, quick actions for splitting or sending money, and active splits with clear progress indicators so users always know where things stand.</p>
+        <div class="flex justify-center">
+          <div class="w-full max-w-sm rounded-2xl border border-border overflow-hidden bg-white shadow-sm">
+            <img src="../assets/splashme-home.png" alt="SplashMe Home" class="w-full" />
+          </div>
+        </div>
+      </div>
+
+      <div>
+        <h3 class="text-lg font-semibold mb-2">Create Split</h3>
+        <p class="text-secondary text-sm mb-6">Straightforward form for naming the expense, setting amount and category, adding participants, and choosing how to split—equal, custom, or by percentage.</p>
+        <div class="flex justify-center">
+          <div class="w-full max-w-sm rounded-2xl border border-border overflow-hidden bg-white shadow-sm">
+            <img src="../assets/splashme-create.png" alt="SplashMe Create Split" class="w-full" />
+          </div>
+        </div>
+      </div>
+
+      <div>
+        <h3 class="text-lg font-semibold mb-2">Bill Details & Tracking</h3>
+        <p class="text-secondary text-sm mb-6">Clear remaining balance, progress ring, participant list with paid/pending status, and actions to manage the split or share a payment link.</p>
+        <div class="flex justify-center">
+          <div class="w-full max-w-sm rounded-2xl border border-border overflow-hidden bg-white shadow-sm">
+            <img src="../assets/splashme-bill.png" alt="SplashMe Bill Details" class="w-full" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="mb-16 border-t border-border pt-16">
+      <h2 class="text-xl font-semibold mb-4">Reflection</h2>
+      <p class="text-secondary leading-relaxed">
+        SplashMe shows how simplifying complex financial interactions—calculations, reminders, status tracking—can significantly improve usability and reduce friction in everyday payment experiences. The design prioritizes transparency and progress feedback so users feel in control rather than chasing people for money.
+      </p>
+    </section>
+
+    <div class="flex justify-between items-center border-t border-border pt-8">
+      <a href="ledgerflow.html" class="text-sm font-medium text-secondary hover:text-accent">← LedgerFlow</a>
+      <a href="mamacare.html" class="text-sm font-medium text-primary hover:text-accent">Next: MamaCare →</a>
+    </div>
+  </main>
+
+  <footer class="border-t border-border py-8 mt-12">
+    <div class="max-w-6xl mx-auto px-6 text-center text-sm text-secondary">
+      © 2026 Oluwatomilola Folorunsho
+    </div>
+  </footer>
+</body>
+</html>
